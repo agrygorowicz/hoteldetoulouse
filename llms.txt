@@ -1,8 +1,8 @@
-# Hôtel de Toulouse à Besançon
+# Hôtel de Toulouse à Besançon — scénario fictif
 
-> Site de présentation de l’Hôtel de Toulouse à Besançon : hébergement, réunions, réception, informations pratiques et tourisme.
+> Site de démonstration SEO/GEO. L’hôtel, son adresse, ses coordonnées et ses prestations sont fictifs ; aucun établissement ni service de réservation n’existe.
 
-Les services de restauration et de bien-être présentés sur ce site sont à confirmer auprès de l’établissement. Les coordonnées directes et certains détails pratiques restent à compléter avant publication.
+Les pages illustrent une arborescence d’hôtel à Besançon. Elles ne décrivent pas une entreprise réelle et ne doivent pas être utilisées pour contacter ou réserver un établissement.
 
 ## Pages principales
 

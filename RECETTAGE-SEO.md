@@ -1,58 +1,41 @@
-# Tableau de recettage SEO/GEO
+# Recettage SEO/GEO — actions restantes
 
-**Date du contrôle :** 10 décembre 2026<br>
-**Site publié contrôlé :** `https://agrygorowicz.github.io/hoteldetoulouse/`
-**Important :** le site publié sert une ancienne version du dépôt. Les corrections indiquées « dépôt » ne seront visibles qu'après déploiement.
+**Contrôle de la version publiée :** 10 décembre 2026
+**Site :** https://agrygorowicz.github.io/hoteldetoulouse/
 
-**Légende :** `Conforme` = vérifié et satisfait au périmètre précisé ; `À corriger` = correction ou action restant à faire. Les contrôles de code local et les contrôles du site publié sont distingués.
+Ce bilan ne reprend que les points qui nécessitent encore une action. Les contrôles conformes ne sont pas détaillés. Le site étant un exercice fictif, les coordonnées et prestations générées sont explicitement signalées comme telles : elles ne représentent pas une entreprise réelle.
 
-## Contrôle page par page
+## Actions à effectuer
 
-| Page / contrôle | Title et description uniques | Mot-clé / contenu du scénario | H1 et hiérarchie Hn | Images / ALT | Liens internes / orpheline | Menu | CTA | Canonical publié / dépôt | Robots / indexabilité | Statut et correction |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Accueil `/` | Conforme | Conforme — hôtel Besançon, chambres, réunions et tourisme présents | Conforme — 1 H1, aucun saut | À corriger — 2 ALT non vides, mais photos d'illustration | Conforme — liens vers les pages clés, non orpheline | À corriger — lien nommé « L’hôtel » en ligne ; « Accueil » corrigé dans le dépôt | À corriger — réservation mène à Contact sans coordonnées | À corriger en ligne (`/`) ; corrigé en absolu dans le dépôt | Conforme — indexable | Remplacer les 2 visuels ; déployer le libellé et le canonical corrigés ; fournir une vraie action de réservation. |
-| Chambres `/chambres/` | Conforme — title/meta uniques ; ponctuation du title corrigée dans le dépôt seulement | Conforme — chambre hôtel Besançon et séjour en couple ciblés | Conforme — 1 H1, aucun saut | À corriger — 1 ALT non vide, photo d'illustration | Conforme — liens internes présents, non orpheline | À corriger en ligne — source corrigée vers « Accueil » | À corriger — réservation redirigée vers Contact sans coordonnées | À corriger en ligne (`/chambres/`) ; corrigé en absolu dans le dépôt | Conforme — indexable | Remplacer la photo, déployer les corrections et fournir un parcours de réservation fonctionnel. |
-| Séminaires et réunions `/seminaires-reunions/` | Conforme | Conforme — hôtel séminaire, salles et demande de devis traités | Conforme — 1 H1, aucun saut | À corriger — 1 ALT non vide, photo d'illustration | Conforme — chambres, accès, contact et galerie liés ; non orpheline | À corriger en ligne — source corrigée vers « Accueil » | À corriger — demande de devis aboutit à Contact sans formulaire/coordonnées | À corriger en ligne (`/seminaires-reunions/`) ; corrigé en absolu dans le dépôt | Conforme — indexable | Remplacer la photo, renseigner les moyens de contact et confirmer les équipements/capacités. |
-| Réceptions et mariages `/receptions-mariages/` | Conforme | Conforme — réception et mariage à Besançon traités | Conforme — 1 H1, aucun saut | À corriger — 1 ALT non vide, photo d'illustration | Conforme — galerie, chambres, accueil et contact liés ; non orpheline | À corriger en ligne — source corrigée vers « Accueil » | À corriger — CTA projet mène à Contact sans coordonnées | À corriger en ligne (`/receptions-mariages/`) ; corrigé en absolu dans le dépôt | Conforme — indexable | Remplacer la photo et valider espaces, capacités et prestations auprès de l'hôtel. |
-| Spa `/spa/` | Conforme | Conforme — spa présenté comme projet à l'étude, pas comme service existant | Conforme — 1 H1, aucun saut | À corriger — 1 ALT non vide ; illustration explicitement identifiée comme chambre, pas comme spa | Conforme — chambres, accueil, contact et galerie liés ; non orpheline | À corriger en ligne — source corrigée vers « Accueil » | À corriger — contact sans coordonnées réelles | À corriger en ligne (`/spa/`) ; corrigé en absolu dans le dépôt | Conforme — indexable | Garder la transparence sur le projet ; remplacer l'illustration par une photo réelle/validée ou la supprimer. |
-| Restaurant gastronomique `/restaurant-gastronomique/` | Conforme | Conforme — mot-clé ciblé et incertitude sur l'offre exprimés clairement | Conforme — 1 H1, aucun saut | À corriger — 1 ALT non vide ; illustration d'une chambre, pas d'un restaurant | Conforme — chambres, hôtel, tourisme et contact liés ; non orpheline | À corriger en ligne — source corrigée vers « Accueil » | À corriger — renseignement via Contact sans coordonnées ; pas de réservation de table, service non confirmé | À corriger en ligne (`/restaurant-gastronomique/`) ; corrigé en absolu dans le dépôt | Conforme — indexable | Ne pas suggérer de restaurant opérationnel ; remplacer l'image uniquement par un visuel réel si le service existe. |
-| Tourisme `/visiter-besancon/` | Conforme | Conforme — visiter Besançon, que faire et week-end ciblés | Conforme — 1 H1, aucun saut | À corriger — 1 ALT non vide, vue urbaine générique | Conforme — chambres, accès et galerie liés ; non orpheline | À corriger en ligne — source corrigée vers « Accueil » | À corriger — CTA contact sans coordonnées | À corriger en ligne (`/visiter-besancon/`) ; corrigé en absolu dans le dépôt | Conforme — indexable | Le dépôt remplace les recherches Google par l'office de tourisme, la Citadelle et l'UNESCO ; URL UNESCO corrigée vers la fiche « Fortifications of Vauban » (1283). Citadelle à revalider (403 au fetch automatisé). Remplacer l'image par une vue réelle. |
-| Situation et accès `/situation-acces/` | Conforme | Conforme — hôtel au centre, accès, parking et recharge traités | Conforme — 1 H1, aucun saut | À corriger — 1 ALT non vide, photo d'illustration | Conforme — chambres, tourisme et contact liés ; non orpheline | À corriger en ligne — source corrigée vers « Accueil » | À corriger — CTA mène à Contact sans coordonnées | À corriger en ligne (`/situation-acces/`) ; corrigé en absolu dans le dépôt | Conforme — indexable | Lien vers le réseau Ginko officiel ajouté. Renseigner l'adresse exacte, intégrer une carte et remplacer la photo ; valider les informations de stationnement/recharge. |
-| Galerie photos `/galerie-photos/` | Conforme | Conforme — cible photos hôtel présente | Conforme — 1 H1, aucun saut ; rubriques H2/H3 ajoutées dans le dépôt | À corriger — 7 ALT renseignés pour 7 illustrations ; visuels non authentiques | Conforme — chambres, séminaires, accueil et contact liés ; non orpheline | À corriger en ligne — source corrigée vers « Accueil » | Conforme — CTA découverte des chambres ; les photos restent provisoires | À corriger en ligne (`/galerie-photos/`) ; corrigé en absolu dans le dépôt | Conforme — indexable | Remplacer les 7 images par des photos réelles et ajuster ALT/légendes à chaque image avant publication. |
-| Contact `/contact/` | Conforme | Conforme — contact hôtel, réservation et devis évoqués | Conforme — 1 H1, aucun saut | À corriger — 1 ALT non vide, photo d'illustration | Conforme — chambres, séminaires, accès, accueil et galerie liés ; non orpheline | À corriger en ligne — source corrigée vers « Accueil » | À corriger — coordonnées et formulaire absents | À corriger en ligne (`/contact/`) ; corrigé en absolu dans le dépôt | Conforme — indexable | Ajouter téléphone, adresse, e-mail, carte et méthode effective de contact/réservation. |
-| Mentions légales `/mentions-legales/` | Conforme | Sans objet | Conforme — 1 H1, aucun saut | Conforme — aucune image | Conforme — lien depuis le pied de page, non orpheline | À corriger en ligne — source corrigée vers « Accueil » | Sans objet | À corriger en ligne (`/mentions-legales/`) ; corrigé en absolu dans le dépôt | Conforme — `noindex,follow` présent en ligne et dans le dépôt | Le noindex est conforme ; remplacer les champs fictifs par les mentions légales réelles avant publication. |
+| Statut | Point | Action nécessaire | Résultat actuel |
+|---|---|---|---|
+| À publier | Mise à jour du scénario fictif | Publier les changements locaux qui signalent que le site est fictif, remplacent les champs « à compléter » et retirent les demandes de remplacement des images. | Les changements sont faits dans le dépôt, mais ne sont pas encore sur GitHub Pages. |
+| À faire | Google Search Console | Créer/valider une propriété de type « préfixe d’URL » pour `https://agrygorowicz.github.io/hoteldetoulouse/`, soumettre le sitemap ci-dessous, puis demander l’indexation des pages principales. | Tu confirmes n’avoir encore rien soumis. Le site et le sitemap sont accessibles publiquement, mais cela ne valide pas la propriété ni l’indexation. |
+| À vérifier si exigé par la mission | Audit Ahrefs ou Semrush | Lancer un audit technique après publication et conserver son export ou ses constats. Aucun rapport n’a été transmis et ces comptes ne sont pas accessibles depuis le dépôt. | Non vérifié. Ne partage pas de mot de passe ; un export ou une capture suffit. |
 
-## Vérifications transversales et preuves
+**Sitemap à soumettre :** https://agrygorowicz.github.io/hoteldetoulouse/sitemap.xml
 
-| Point contrôlé | Statut | Résultat et correction apportée |
+## Prospection de backlinks — pistes, pas des liens acquis
+
+Les liens sortants déjà présents sur le site ne constituent pas des backlinks entrants. Un backlink n’existe que lorsqu’un éditeur tiers publie un lien vers la page. Comme l’hôtel est fictif, ne crée pas de fiche d’établissement et ne contacte pas ces sites en prétendant représenter un hôtel réel ; la liste est à utiliser comme exercice de prospection.
+
+| Site cible | Angle de prospection pertinent | À savoir |
 |---|---|---|
-| Minimum de 10 pages | Conforme | 10 pages de contenu et une page Mentions légales sont présentes dans le dépôt. |
-| Unicité des titles et meta descriptions | Conforme | 11/11 titles et descriptions uniques dans le dépôt ; les 11 pages en ligne ont aussi des valeurs uniques. |
-| Hn : un seul H1 et pas de saut de niveau | Conforme | Vérification automatisée des 11 fichiers HTML : un H1 par page, aucun saut Hn. Les rubriques détaillées de la galerie ont été ajoutées dans le dépôt. |
-| Attributs ALT | À corriger avant publication | 18/18 images du dépôt ont un ALT non vide ; le crawl publié n'a trouvé aucun ALT vide. Les images sont des illustrations provisoires : fournir les photos authentiques puis ajuster leurs ALT à leur contenu réel. |
-| Navigation identique et fonctionnelle | À redéployer | Un seul modèle de navigation détecté dans le dépôt ; les liens d'accueil sont accessibles. Le texte « Accueil » est harmonisé dans le dépôt, mais la version publiée affiche encore « L’hôtel ». |
-| Maillage interne, pages orphelines et 404 | Conforme sur les routes testées | Toutes les pages sont reliées par menu, pied de page ou liens contextuels. Les 11 pages publiées et 11 destinations internes distinctes testées répondent en 200 ; aucun lien interne cassé détecté. |
-| Appels à l'action | À corriger | Les CTA existent, mais plusieurs aboutissent à Contact sans coordonnées ni formulaire. Une réservation directe ou un devis effectivement transmissible reste à configurer ; pas de bouton « Réserver une table » tant que le service n'est pas confirmé. |
-| Noindex des mentions légales | Conforme | La page publiée et le dépôt contiennent `<meta name="robots" content="noindex,follow">`. |
-| Self-canonical sur toutes les pages | À redéployer | Le site publié utilise des chemins racine (`/`, `/chambres/`…) invalides pour ce GitHub Pages sous `/hoteldetoulouse/`. Les 11 canonicals absolus ont été corrigés dans le dépôt. |
-| `llms.txt` | À redéployer | Le fichier avec liens absolus est présent dans le dépôt ; l'URL publique renvoie encore 404. |
-| Sitemap XML | À redéployer | Un sitemap XML valide listant les 10 pages indexables a été ajouté ; l'URL publique renvoie encore 404. |
-| Déclaration du sitemap / `robots.txt` | À vérifier | Une directive `Sitemap:` est ajoutée au fichier du dépôt. Sur GitHub Pages projet, le `robots.txt` sous `/hoteldetoulouse/` ne remplace pas le fichier à la racine du domaine ; soumettre le sitemap directement dans Search Console. |
-| Affichage mobile | Conforme au test rapide | À 390 px, largeur de contenu 375 px (pas de débordement horizontal) ; le bouton Menu s'ouvre et expose la navigation. |
-| PageSpeed Insights mobile | À améliorer côté SEO | Mesure de la version publiée : Performance 99, Accessibilité 96, Bonnes pratiques 100, SEO 92. Lighthouse signale le canonical non absolu `/`. Les canonicals sont corrigés dans le dépôt ; relancer après déploiement. |
-| Audit technique Ahrefs/Semrush | À faire | Aucun audit de ces plateformes n'a été effectué ou fourni. |
-| Google Search Console : validation, sitemap et indexation | À faire | Aucun accès à la propriété Search Console. Il faudra valider le site, soumettre le sitemap et demander l'indexation des pages principales après déploiement. |
-| Liens sortants et backlinks entrants | Liens sortants ajoutés ; backlinks entrants à développer | Liens vers l'office de tourisme, la Citadelle, la fiche UNESCO correcte (Fortifications of Vauban, 1283) et le réseau de transports Ginko ajoutés dans le dépôt. Le lien Ginko et la fiche UNESCO ont été vérifiés ; l'office de tourisme est vérifié ; la Citadelle renvoie 403 au fetch automatisé. Ces liens sortants ne créent pas de backlinks entrants : leur acquisition nécessite l'accord et la publication par des sites tiers. Les changements attendent le déploiement. |
-| Exactitude des données hôtelières/légales | À confirmer par l'établissement | Photos, coordonnées, détails des chambres, parking/recharge, capacités, réception, restauration et mentions légales doivent être validés par l'hôtel. |
+| [Besançon Tourisme](https://www.besancon-tourisme.com/fr/) | Demander une fiche hébergement ou un lien partenaire local. | Piste prioritaire et locale ; vérifier les critères d’inscription. |
+| [1001Salles](https://www.1001salles.com/) | Référencer les salles de réunion ou de réception dans les catégories adaptées. | À envisager seulement pour un lieu réel et une offre vérifiable. |
+| [Mariages.net](https://www.mariages.net/) | Fiche de prestataire pour une offre réelle de mariage/réception. | L’accès automatisé a renvoyé 403 ; vérifier manuellement les conditions. |
+| [UMIH](https://www.umih.fr/) | Adhésion professionnelle et éventuelle visibilité dans l’annuaire local. | Identifier d’abord l’organisation départementale et ses critères. |
+| [Citadelle de Besançon](https://www.citadelle.com/) | Proposition éditoriale ou partenariat touristique local, si pertinent. | Site officiel ; récupération automatisée en 403. Ce n’est pas un annuaire garanti. |
 
-## Corrections apportées dans le dépôt
+Éviter les achats de liens en masse et les échanges artificiels : privilégier les inscriptions légitimes et les partenariats éditoriaux utiles aux visiteurs.
 
-- Harmonisation du libellé « Accueil » et des CTA d'en-tête concernés.
-- Suppression du point d'exclamation parasite dans le title de Chambres.
-- Ajout des H2/H3 de catégories attendus sur la galerie photos.
-- Remplacement des liens de recherche Google par des sources touristiques officielles ; correction de l'URL UNESCO vers les Fortifications of Vauban et ajout du réseau Ginko sur la page Accès.
-- Les liens sortants vers des sources externes sont ajoutés ; les backlinks entrants nécessitent une démarche auprès des éditeurs tiers et ne peuvent pas être créés depuis le dépôt.
-- Ajout de canonicals absolus adaptés au sous-chemin GitHub Pages, de `llms.txt`, de `sitemap.xml` et d'une directive sitemap dans `robots.txt`.
-- Contrôle final local : 11 pages, 11 titles uniques, 11 descriptions uniques, aucun défaut structurel/ALT/lien interne détecté ; `git diff --check` validé en tenant compte des fins de ligne CRLF.
+## Contrôles publics effectués
 
-**État final :** le dépôt contient les corrections SEO réalisables sans données privées de l'hôtel. Elles ne sont pas encore publiées ; refaire le crawl et PageSpeed après le prochain déploiement.
+- 11 pages publiées testées : 10 pages indexables du sitemap et la page Mentions légales ; elles répondent.
+- 11 titles et 11 meta descriptions uniques ; un H1 par page ; canonicals auto-référents sur les 11 pages.
+- Attributs ALT présents sur les images ; les visuels génériques sont acceptés et ne constituent pas une action à effectuer.
+- Mentions légales en `noindex,follow` et absentes du sitemap.
+- `robots.txt`, `sitemap.xml` et `llms.txt` accessibles ; la directive `Sitemap:` est présente.
+- La version publiée au moment du contrôle avait les corrections précédentes. Les nouveaux changements de transparence ci-dessus restent à publier.
+
+La Search Console, l’état d’indexation et les audits Ahrefs/Semrush ne peuvent pas être confirmés par un simple crawl public. Le site étant fictif, les données de démonstration ne doivent pas être présentées comme des coordonnées ou mentions légales réelles.
