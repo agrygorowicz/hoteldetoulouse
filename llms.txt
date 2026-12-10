@@ -1,0 +1,22 @@
+# Hôtel de Toulouse à Besançon
+
+> Site de présentation de l’Hôtel de Toulouse à Besançon : hébergement, réunions, réception, informations pratiques et tourisme.
+
+Les services de restauration et de bien-être présentés sur ce site sont à confirmer auprès de l’établissement. Les coordonnées directes et certains détails pratiques restent à compléter avant publication.
+
+## Pages principales
+
+- [Accueil](https://agrygorowicz.github.io/hoteldetoulouse/)
+- [Chambres](https://agrygorowicz.github.io/hoteldetoulouse/chambres/)
+- [Séminaires et réunions](https://agrygorowicz.github.io/hoteldetoulouse/seminaires-reunions/)
+- [Réceptions et mariages](https://agrygorowicz.github.io/hoteldetoulouse/receptions-mariages/)
+- [Projet bien-être](https://agrygorowicz.github.io/hoteldetoulouse/spa/)
+- [Restauration](https://agrygorowicz.github.io/hoteldetoulouse/restaurant-gastronomique/)
+- [Visiter Besançon](https://agrygorowicz.github.io/hoteldetoulouse/visiter-besancon/)
+- [Situation et accès](https://agrygorowicz.github.io/hoteldetoulouse/situation-acces/)
+- [Galerie photos](https://agrygorowicz.github.io/hoteldetoulouse/galerie-photos/)
+- [Contact](https://agrygorowicz.github.io/hoteldetoulouse/contact/)
+
+## Informations légales
+
+- [Mentions légales](https://agrygorowicz.github.io/hoteldetoulouse/mentions-legales/) (page non indexable)
