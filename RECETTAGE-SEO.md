@@ -1,41 +1,42 @@
-# Recettage SEO/GEO — actions restantes
+# Recettage SEO/GEO — état après publication
 
-**Contrôle de la version publiée :** 10 décembre 2026
+**Contrôle :** 10 décembre 2026
 **Site :** https://agrygorowicz.github.io/hoteldetoulouse/
 
-Ce bilan ne reprend que les points qui nécessitent encore une action. Les contrôles conformes ne sont pas détaillés. Le site étant un exercice fictif, les coordonnées et prestations générées sont explicitement signalées comme telles : elles ne représentent pas une entreprise réelle.
+## Actions restantes
 
-## Actions à effectuer
+**Aucune action obligatoire dans le périmètre retenu.** Le site est un exercice fictif ; tu as choisi de ne pas le soumettre à l’indexation et de ne pas effectuer d’audit approfondi.
 
-| Statut | Point | Action nécessaire | Résultat actuel |
-|---|---|---|---|
-| À publier | Mise à jour du scénario fictif | Publier les changements locaux qui signalent que le site est fictif, remplacent les champs « à compléter » et retirent les demandes de remplacement des images. | Les changements sont faits dans le dépôt, mais ne sont pas encore sur GitHub Pages. |
-| À faire | Google Search Console | Créer/valider une propriété de type « préfixe d’URL » pour `https://agrygorowicz.github.io/hoteldetoulouse/`, soumettre le sitemap ci-dessous, puis demander l’indexation des pages principales. | Tu confirmes n’avoir encore rien soumis. Le site et le sitemap sont accessibles publiquement, mais cela ne valide pas la propriété ni l’indexation. |
-| À vérifier si exigé par la mission | Audit Ahrefs ou Semrush | Lancer un audit technique après publication et conserver son export ou ses constats. Aucun rapport n’a été transmis et ces comptes ne sont pas accessibles depuis le dépôt. | Non vérifié. Ne partage pas de mot de passe ; un export ou une capture suffit. |
+## Contrôles après déploiement
 
-**Sitemap à soumettre :** https://agrygorowicz.github.io/hoteldetoulouse/sitemap.xml
+| Point contrôlé | Résultat |
+|---|---|
+| Pages publiées | 11/11 pages testées répondent ; 10 pages indexables dans le sitemap et Mentions légales séparée. |
+| Titles et meta descriptions | Uniques sur les 11 pages. |
+| Canonicals | Auto-référents et corrects sur les 11 pages. |
+| Hn | Un H1 par page, sans saut de niveau détecté. |
+| Images et ALT | ALT descriptifs présents ; les visuels génériques sont acceptés et ne demandent aucune modification. |
+| Pages fictives | Le caractère fictif est signalé sur les pages ; les coordonnées ne peuvent pas servir à contacter un établissement réel. |
+| Mentions légales | `noindex,follow` présent ; la page est exclue du sitemap. |
+| Fichiers techniques | `robots.txt`, `sitemap.xml` (10 URLs) et `llms.txt` sont accessibles ; la directive `Sitemap:` est présente. |
 
-## Prospection de backlinks — pistes, pas des liens acquis
+## Vérifications non réalisées par choix
 
-Les liens sortants déjà présents sur le site ne constituent pas des backlinks entrants. Un backlink n’existe que lorsqu’un éditeur tiers publie un lien vers la page. Comme l’hôtel est fictif, ne crée pas de fiche d’établissement et ne contacte pas ces sites en prétendant représenter un hôtel réel ; la liste est à utiliser comme exercice de prospection.
+| Point | État |
+|---|---|
+| Google Search Console | Aucune propriété validée, aucun sitemap soumis ni demande d’indexation. C’est volontaire pour cet exercice ; ce n’est pas une correction en attente. |
+| Audit Ahrefs/Semrush | Non effectué, conformément à ta décision de ne pas faire d’audit poussé. |
 
-| Site cible | Angle de prospection pertinent | À savoir |
+## Pistes de backlinks — exercice de prospection uniquement
+
+Les liens sortants présents sur le site ne sont pas des backlinks entrants. Les sites ci-dessous sont des prospects théoriques, pas des liens obtenus. L’hôtel étant fictif, ne crée pas de fiche et ne sollicite pas ces sites en prétendant représenter un établissement réel.
+
+| Site cible | Pertinence potentielle | Remarque |
 |---|---|---|
-| [Besançon Tourisme](https://www.besancon-tourisme.com/fr/) | Demander une fiche hébergement ou un lien partenaire local. | Piste prioritaire et locale ; vérifier les critères d’inscription. |
-| [1001Salles](https://www.1001salles.com/) | Référencer les salles de réunion ou de réception dans les catégories adaptées. | À envisager seulement pour un lieu réel et une offre vérifiable. |
-| [Mariages.net](https://www.mariages.net/) | Fiche de prestataire pour une offre réelle de mariage/réception. | L’accès automatisé a renvoyé 403 ; vérifier manuellement les conditions. |
-| [UMIH](https://www.umih.fr/) | Adhésion professionnelle et éventuelle visibilité dans l’annuaire local. | Identifier d’abord l’organisation départementale et ses critères. |
-| [Citadelle de Besançon](https://www.citadelle.com/) | Proposition éditoriale ou partenariat touristique local, si pertinent. | Site officiel ; récupération automatisée en 403. Ce n’est pas un annuaire garanti. |
+| [Besançon Tourisme](https://www.besancon-tourisme.com/fr/) | Annuaire d’hébergements ou page partenaire locale. | Piste prioritaire ; vérifier les critères d’inscription. |
+| [1001Salles](https://www.1001salles.com/) | Référencement de salles de réunion ou de réception. | Adapté uniquement à un lieu réel et à une offre vérifiable. |
+| [Mariages.net](https://www.mariages.net/) | Fiche de prestataire mariage/réception. | Accès automatisé en 403 lors du contrôle ; conditions à vérifier manuellement. |
+| [UMIH](https://www.umih.fr/) | Réseau professionnel hôtels-cafés-restaurants et éventuel annuaire local. | Vérifier l’antenne départementale et les conditions d’adhésion. |
+| [Citadelle de Besançon](https://www.citadelle.com/) | Partenariat éditorial ou contenu touristique local. | Site officiel ; récupération automatisée en 403. Ce n’est pas un annuaire garanti. |
 
-Éviter les achats de liens en masse et les échanges artificiels : privilégier les inscriptions légitimes et les partenariats éditoriaux utiles aux visiteurs.
-
-## Contrôles publics effectués
-
-- 11 pages publiées testées : 10 pages indexables du sitemap et la page Mentions légales ; elles répondent.
-- 11 titles et 11 meta descriptions uniques ; un H1 par page ; canonicals auto-référents sur les 11 pages.
-- Attributs ALT présents sur les images ; les visuels génériques sont acceptés et ne constituent pas une action à effectuer.
-- Mentions légales en `noindex,follow` et absentes du sitemap.
-- `robots.txt`, `sitemap.xml` et `llms.txt` accessibles ; la directive `Sitemap:` est présente.
-- La version publiée au moment du contrôle avait les corrections précédentes. Les nouveaux changements de transparence ci-dessus restent à publier.
-
-La Search Console, l’état d’indexation et les audits Ahrefs/Semrush ne peuvent pas être confirmés par un simple crawl public. Le site étant fictif, les données de démonstration ne doivent pas être présentées comme des coordonnées ou mentions légales réelles.
+Privilégier les partenariats éditoriaux utiles et les inscriptions légitimes ; éviter les achats de liens en masse et les échanges artificiels.
